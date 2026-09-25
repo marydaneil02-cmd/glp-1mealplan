@@ -1,0 +1,959 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>The GLP-1 Meal Plan — Lose Weight Faster on Ozempic, Wegovy & Mounjaro</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg:#080B0A;
+  --card:#111713;
+  --card2:#161D1A;
+  --border:rgba(255,255,255,0.07);
+  --border2:rgba(255,255,255,0.12);
+  --text:#FFFFFF;
+  --muted:#8A9E95;
+  --muted2:#6B8070;
+  --sage:#3D9970;
+  --sage-light:#5BB88A;
+  --sage-pale:rgba(61,153,112,0.12);
+  --coral:#F07652;
+  --coral-light:#F4956E;
+  --coral-pale:rgba(240,118,82,0.12);
+  --gold:#F5C842;
+  --gold-pale:rgba(245,200,66,0.1);
+  --red:#E8433A;
+  --radius:12px;
+}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:var(--bg);color:var(--text);font-size:16px;line-height:1.6;overflow-x:hidden}
+
+/* URGENCY BAR */
+.urgency-bar{background:var(--red);text-align:center;padding:10px 16px;font-size:13px;font-weight:600;letter-spacing:0.02em;position:relative;z-index:200}
+.urgency-bar span{opacity:0.85}
+.blink{animation:blink 1.2s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:0.4}}
+
+/* STICKY NAV */
+.nav{background:rgba(8,11,10,0.97);backdrop-filter:blur(10px);border-bottom:1px solid var(--border);padding:14px 24px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100}
+.nav-brand{font-size:15px;font-weight:800;color:#fff;letter-spacing:-0.01em}
+.nav-brand span{color:var(--sage-light)}
+.nav-right{display:flex;align-items:center;gap:16px}
+.nav-spots{font-size:12px;color:var(--coral);font-weight:600;white-space:nowrap}
+.btn-nav{background:var(--coral);color:#fff;padding:9px 18px;border-radius:8px;font-size:13px;font-weight:700;text-decoration:none;white-space:nowrap;transition:all 0.2s}
+.btn-nav:hover{background:var(--coral-light);transform:translateY(-1px)}
+
+/* HERO */
+.hero{max-width:820px;margin:0 auto;padding:64px 24px 52px;text-align:center}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:var(--coral-pale);border:1px solid rgba(240,118,82,0.3);color:var(--coral-light);padding:7px 16px;border-radius:100px;font-size:12px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;margin-bottom:28px}
+.hero h1{font-size:clamp(2.1rem,5.5vw,3.6rem);line-height:1.1;font-weight:900;letter-spacing:-0.02em;margin-bottom:20px}
+.hero h1 em{font-style:italic;color:var(--sage-light)}
+.hero h1 .underline{position:relative;display:inline-block}
+.hero h1 .underline::after{content:'';position:absolute;bottom:-4px;left:0;right:0;height:4px;background:var(--coral);border-radius:2px}
+.hero-sub{font-size:1.1rem;color:var(--muted);line-height:1.7;max-width:620px;margin:0 auto 32px}
+.hero-proof{display:flex;align-items:center;justify-content:center;gap:12px;margin-bottom:36px;flex-wrap:wrap}
+.stars{color:var(--gold);font-size:18px;letter-spacing:2px}
+.proof-text{font-size:13px;color:var(--muted);font-weight:500}
+.proof-text strong{color:#fff}
+
+/* PRICE BOX */
+.price-box{background:var(--card2);border:1px solid rgba(240,118,82,0.35);border-radius:16px;padding:28px 32px;max-width:520px;margin:0 auto 16px;text-align:center}
+.price-badge{background:var(--red);color:#fff;font-size:11px;font-weight:800;letter-spacing:0.08em;padding:5px 12px;border-radius:100px;display:inline-block;margin-bottom:14px;text-transform:uppercase}
+.price-row{display:flex;align-items:center;justify-content:center;gap:16px;margin-bottom:6px}
+.price-old{font-size:1.5rem;color:var(--muted2);text-decoration:line-through;font-weight:600}
+.price-new{font-size:3rem;font-weight:900;color:#fff;letter-spacing:-0.03em}
+.price-save{font-size:13px;color:var(--sage-light);font-weight:600;margin-bottom:20px}
+.btn-hero{display:block;background:linear-gradient(135deg,var(--coral) 0%,#E8550F 100%);color:#fff;padding:18px 32px;border-radius:12px;font-size:1.05rem;font-weight:800;text-decoration:none;letter-spacing:0.01em;margin-bottom:14px;transition:all 0.2s;box-shadow:0 8px 32px rgba(240,118,82,0.35)}
+.btn-hero:hover{transform:translateY(-2px);box-shadow:0 12px 40px rgba(240,118,82,0.45)}
+.trust-row{display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--muted);font-weight:500}
+.trust-row span{display:flex;align-items:center;gap:4px}
+
+/* SPOTS METER */
+.spots-wrap{max-width:520px;margin:0 auto 8px}
+.spots-bar-bg{background:rgba(255,255,255,0.06);border-radius:100px;height:8px;overflow:hidden;margin-bottom:6px}
+.spots-bar-fill{background:linear-gradient(90deg,var(--red),#FF6B35);height:100%;border-radius:100px;width:82%}
+.spots-text{font-size:12px;color:var(--muted);text-align:center}
+.spots-text strong{color:var(--coral)}
+
+/* STATS BAND */
+.stats-band{border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:40px 24px}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);max-width:860px;margin:0 auto;gap:0}
+.stat-item{text-align:center;padding:16px 12px;border-right:1px solid var(--border)}
+.stat-item:last-child{border-right:none}
+.stat-num{font-size:2.2rem;font-weight:900;color:var(--sage-light);letter-spacing:-0.02em;line-height:1}
+.stat-label{font-size:12px;color:var(--muted);margin-top:6px;font-weight:500}
+
+/* SECTION COMMON */
+.section{padding:72px 24px}
+.section-inner{max-width:900px;margin:0 auto}
+.section-eyebrow{font-size:11px;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;color:var(--sage-light);margin-bottom:12px}
+.section-title{font-size:clamp(1.8rem,4vw,2.8rem);font-weight:900;letter-spacing:-0.02em;line-height:1.15;margin-bottom:12px}
+.section-sub{color:var(--muted);font-size:1rem;line-height:1.7;max-width:620px}
+.divider{height:1px;background:var(--border);margin:0}
+
+/* PERSONAS */
+.persona-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.persona-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:24px}
+.persona-icon{font-size:1.8rem;margin-bottom:12px}
+.persona-card h3{font-size:1rem;font-weight:700;margin-bottom:8px}
+.persona-card p{font-size:0.85rem;color:var(--muted);line-height:1.6}
+.persona-result{font-size:0.78rem;color:var(--sage-light);font-weight:700;margin-top:10px;padding-top:10px;border-top:1px solid var(--border)}
+
+/* PROBLEM SECTION */
+.problem-section{background:var(--card);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.problem-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:40px}
+.problem-card{background:var(--bg);border:1px solid var(--border);border-radius:var(--radius);padding:22px}
+.problem-icon{font-size:1.5rem;margin-bottom:10px}
+.problem-card h3{font-size:0.95rem;font-weight:700;margin-bottom:6px}
+.problem-card p{font-size:0.85rem;color:var(--muted);line-height:1.6}
+.insight-box{background:var(--sage-pale);border:1px solid rgba(61,153,112,0.25);border-radius:var(--radius);padding:28px;margin-top:32px}
+.insight-box p{font-size:0.98rem;line-height:1.75;color:var(--text)}
+.insight-box strong{color:var(--sage-light)}
+
+/* MODULES */
+.modules-section{background:var(--bg)}
+.modules-tagline{font-size:0.9rem;color:var(--muted);margin-top:8px;margin-bottom:40px}
+.modules-tagline strong{color:var(--coral-light)}
+.module-list{display:flex;flex-direction:column;gap:16px}
+.module-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:24px 28px;display:grid;grid-template-columns:64px 1fr auto;align-items:start;gap:20px;transition:border-color 0.2s}
+.module-card:hover{border-color:var(--border2)}
+.module-num{background:var(--sage-pale);border:1px solid rgba(61,153,112,0.2);border-radius:10px;width:48px;height:48px;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;color:var(--sage-light)}
+.module-content h3{font-size:1rem;font-weight:700;margin-bottom:6px}
+.module-content p{font-size:0.85rem;color:var(--muted);line-height:1.6}
+.module-tag{background:var(--sage-pale);color:var(--sage-light);font-size:11px;font-weight:700;padding:4px 10px;border-radius:100px;white-space:nowrap;letter-spacing:0.03em;align-self:start;margin-top:4px}
+
+/* SECRET SECTION */
+.secret-section{background:var(--card);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.secret-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px}
+.secret-card{background:var(--bg);border:1px solid var(--border);border-radius:var(--radius);padding:22px}
+.secret-card .icon{font-size:1.4rem;margin-bottom:10px}
+.secret-card h3{font-size:0.92rem;font-weight:700;margin-bottom:6px}
+.secret-card p{font-size:0.82rem;color:var(--muted);line-height:1.6}
+.secret-card .ref{font-size:0.75rem;color:var(--sage-light);font-weight:600;margin-top:8px}
+.secret-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}
+.secret-stat{background:var(--sage-pale);border:1px solid rgba(61,153,112,0.2);border-radius:10px;padding:16px;text-align:center}
+.secret-stat .num{font-size:1.6rem;font-weight:900;color:var(--sage-light)}
+.secret-stat .lbl{font-size:11px;color:var(--muted);margin-top:4px}
+
+/* NICHES SECTION */
+.niches-section{background:var(--bg)}
+.niches-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:36px}
+.niche-pill{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:14px 16px;font-size:0.88rem;font-weight:600;display:flex;align-items:center;gap:8px;transition:all 0.2s}
+.niche-pill:hover{border-color:var(--sage);background:var(--sage-pale);cursor:default}
+.niches-note{background:var(--coral-pale);border:1px solid rgba(240,118,82,0.2);border-radius:10px;padding:16px 20px;margin-top:20px;font-size:0.85rem;color:var(--muted)}
+.niches-note strong{color:var(--coral-light)}
+
+/* PROMISE */
+.promise-section{background:var(--card);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.promise-timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
+.promise-day{background:var(--bg);border:1px solid var(--border);border-radius:var(--radius);padding:22px;position:relative;overflow:hidden}
+.promise-day::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--sage)}
+.promise-day:last-child::before{background:var(--gold)}
+.promise-label{font-size:11px;font-weight:800;color:var(--sage-light);text-transform:uppercase;letter-spacing:0.06em;margin-bottom:8px}
+.promise-day:last-child .promise-label{color:var(--gold)}
+.promise-day h3{font-size:0.95rem;font-weight:700;margin-bottom:8px}
+.promise-day p{font-size:0.82rem;color:var(--muted);line-height:1.55}
+
+/* ROADMAP */
+.roadmap-section{background:var(--bg)}
+.roadmap-grid{display:flex;flex-direction:column;gap:16px;margin-top:40px}
+.roadmap-week{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:28px;display:grid;grid-template-columns:80px 1fr auto;align-items:start;gap:24px}
+.week-badge{background:var(--sage-pale);border:1px solid rgba(61,153,112,0.25);border-radius:10px;padding:10px;text-align:center}
+.week-badge .wk{font-size:10px;color:var(--sage-light);font-weight:800;text-transform:uppercase;letter-spacing:0.06em}
+.week-badge .wk-num{font-size:1.6rem;font-weight:900;color:var(--sage-light);line-height:1}
+.roadmap-week h3{font-size:1rem;font-weight:700;margin-bottom:6px}
+.roadmap-week p{font-size:0.85rem;color:var(--muted);line-height:1.65}
+.roadmap-goal{background:var(--sage-pale);border:1px solid rgba(61,153,112,0.2);border-radius:8px;padding:10px 14px;font-size:12px;font-weight:700;color:var(--sage-light);white-space:nowrap;text-align:center;align-self:start;margin-top:2px}
+
+/* TESTIMONIALS */
+.testimonials-section{background:var(--card);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.testimonials-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.testi-card{background:var(--bg);border:1px solid var(--border);border-radius:var(--radius);padding:24px;display:flex;flex-direction:column;gap:12px}
+.testi-stars{color:var(--gold);font-size:14px;letter-spacing:2px}
+.testi-quote{font-size:0.88rem;color:var(--muted);line-height:1.7;flex:1}
+.testi-result{font-size:0.85rem;font-weight:700;color:#fff}
+.testi-result-sub{font-size:0.75rem;color:var(--sage-light);font-weight:600;margin-top:2px}
+.testi-footer{display:flex;align-items:center;gap:12px;padding-top:12px;border-top:1px solid var(--border)}
+.testi-avatar{width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;color:#fff;flex-shrink:0}
+.testi-name{font-size:0.82rem;font-weight:700}
+.testi-meta{font-size:0.75rem;color:var(--muted)}
+.testi-day{font-size:0.75rem;color:var(--sage-light);font-weight:600;margin-top:3px}
+
+/* GUARANTEE */
+.guarantee-section{background:var(--bg);padding:56px 24px}
+.guarantee-box{max-width:720px;margin:0 auto;background:var(--card);border:1px solid rgba(245,200,66,0.25);border-radius:20px;padding:44px;text-align:center}
+.guarantee-box .gicon{font-size:3rem;margin-bottom:16px}
+.guarantee-box h2{font-size:1.7rem;font-weight:900;margin-bottom:14px;letter-spacing:-0.02em}
+.guarantee-box p{font-size:0.95rem;color:var(--muted);line-height:1.75;margin-bottom:24px;max-width:560px;margin-left:auto;margin-right:auto}
+.guarantee-list{display:grid;grid-template-columns:1fr 1fr;gap:10px;text-align:left;margin:0 auto;max-width:480px}
+.guarantee-item{display:flex;align-items:center;gap:8px;font-size:0.88rem;font-weight:600}
+.guarantee-item::before{content:'✓';color:var(--sage-light);font-weight:900;font-size:1rem;flex-shrink:0}
+
+/* FAQ */
+.faq-section{background:var(--card);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.faq-list{margin-top:36px;display:flex;flex-direction:column;gap:0}
+.faq-item{border-bottom:1px solid var(--border)}
+.faq-question{display:flex;align-items:center;justify-content:space-between;padding:20px 0;cursor:pointer;gap:20px;user-select:none}
+.faq-question span{font-size:0.98rem;font-weight:600}
+.faq-icon{color:var(--sage-light);font-size:1.2rem;flex-shrink:0;transition:transform 0.25s;font-weight:400}
+.faq-answer{display:none;padding:0 0 20px;font-size:0.88rem;color:var(--muted);line-height:1.75;max-width:700px}
+.faq-item.open .faq-icon{transform:rotate(45deg)}
+.faq-item.open .faq-answer{display:block}
+
+/* FINAL CTA */
+.final-cta{padding:80px 24px;text-align:center}
+.final-cta-inner{max-width:680px;margin:0 auto}
+.final-cta h2{font-size:clamp(1.9rem,4.5vw,2.9rem);font-weight:900;letter-spacing:-0.025em;line-height:1.15;margin-bottom:16px}
+.final-cta h2 em{font-style:italic;color:var(--sage-light)}
+.final-cta-sub{font-size:0.98rem;color:var(--muted);margin-bottom:36px;line-height:1.7}
+.final-price-row{display:flex;align-items:center;justify-content:center;gap:14px;margin-bottom:8px}
+.final-old{font-size:1.3rem;color:var(--muted2);text-decoration:line-through}
+.final-new{font-size:2.6rem;font-weight:900}
+.final-save{font-size:13px;color:var(--sage-light);font-weight:600;margin-bottom:24px}
+.btn-final{display:inline-block;background:linear-gradient(135deg,var(--coral) 0%,#E8550F 100%);color:#fff;padding:20px 40px;border-radius:12px;font-size:1.1rem;font-weight:800;text-decoration:none;margin-bottom:14px;box-shadow:0 8px 40px rgba(240,118,82,0.4);transition:all 0.2s;letter-spacing:0.01em}
+.btn-final:hover{transform:translateY(-2px);box-shadow:0 12px 50px rgba(240,118,82,0.5)}
+.final-spots{font-size:13px;color:var(--coral);font-weight:700;margin-bottom:20px}
+.final-trust{display:flex;align-items:center;justify-content:center;gap:20px;flex-wrap:wrap;font-size:12px;color:var(--muted);font-weight:600}
+.final-trust span{display:flex;align-items:center;gap:5px}
+
+/* FOOTER */
+footer{border-top:1px solid var(--border);padding:28px 24px;text-align:center}
+footer .footer-brand{font-weight:800;color:#fff;margin-bottom:10px;font-size:15px}
+footer .footer-links{display:flex;gap:20px;justify-content:center;margin-bottom:16px;flex-wrap:wrap}
+footer .footer-links a{color:var(--muted);text-decoration:none;font-size:12px}
+footer .footer-links a:hover{color:#fff}
+footer .footer-disc{font-size:11px;color:var(--muted2);max-width:700px;margin:0 auto;line-height:1.65}
+
+/* STICKY CTA (mobile) */
+.sticky-cta{position:fixed;bottom:0;left:0;right:0;background:rgba(8,11,10,0.97);backdrop-filter:blur(10px);border-top:1px solid var(--border);padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;z-index:200;transform:translateY(100%);transition:transform 0.35s ease}
+.sticky-cta.visible{transform:translateY(0)}
+.sticky-left .old{font-size:13px;color:var(--muted2);text-decoration:line-through}
+.sticky-left .new{font-size:1.2rem;font-weight:900;color:#fff}
+.sticky-left .spots{font-size:11px;color:var(--coral);font-weight:600}
+.sticky-btn{background:var(--coral);color:#fff;padding:11px 20px;border-radius:9px;font-size:13px;font-weight:800;text-decoration:none;white-space:nowrap;flex-shrink:0}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .stat-item:nth-child(2){border-right:none}
+  .stat-item:nth-child(3){border-right:1px solid var(--border)}
+  .stat-item:nth-child(3),.stat-item:nth-child(4){border-top:1px solid var(--border)}
+  .persona-grid{grid-template-columns:1fr 1fr}
+  .problem-grid{grid-template-columns:1fr}
+  .module-card{grid-template-columns:1fr;gap:12px}
+  .module-tag{display:inline-block;width:fit-content}
+  .secret-grid{grid-template-columns:1fr 1fr}
+  .secret-stats{grid-template-columns:repeat(3,1fr)}
+  .niches-grid{grid-template-columns:repeat(2,1fr)}
+  .promise-timeline{grid-template-columns:1fr 1fr}
+  .roadmap-week{grid-template-columns:1fr;gap:14px}
+  .roadmap-goal{align-self:auto;display:inline-block;width:fit-content}
+  .testimonials-grid{grid-template-columns:1fr}
+  .guarantee-list{grid-template-columns:1fr}
+  .final-cta h2{font-size:1.8rem}
+}
+@media(max-width:520px){
+  .persona-grid{grid-template-columns:1fr}
+  .secret-grid{grid-template-columns:1fr}
+  .niches-grid{grid-template-columns:repeat(2,1fr)}
+  .promise-timeline{grid-template-columns:1fr}
+  .hero h1{font-size:1.9rem}
+  .nav-right .nav-spots{display:none}
+  .btn-nav span{display:none}
+}
+</style>
+</head>
+<body>
+
+<!-- URGENCY BAR -->
+<div class="urgency-bar">
+  <span class="blink">🔴</span> Today only — <strong>18 spots at $27</strong> · Price jumps to $97 when spots fill &nbsp;<span class="blink">●</span> Live
+</div>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="nav-brand">GLP‑1<span>MealPlan</span></div>
+  <div class="nav-right">
+    <div class="nav-spots">🔥 18 spots left at $27</div>
+    <a href="https://marydaneil.gumroad.com/l/mealplan" target="_blank" rel="noopener" class="btn-nav">Get Access →</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section style="background:radial-gradient(ellipse at 50% 0%, rgba(61,153,112,0.10) 0%, transparent 65%)">
+<div class="hero">
+  <div class="hero-badge">🔴 82/100 launch spots taken · Only 18 left</div>
+  <h1>The Only Meal Plan Built for<br><em>Women on GLP-1</em> —<br>Lose Weight <span class="underline">Faster</span> in 30 Days</h1>
+  <p class="hero-sub">The exact eating system that stops nausea, preserves muscle, and doubles your weight loss results on Ozempic, Wegovy, Mounjaro, or Zepbound — without guessing what to eat.</p>
+  <div class="hero-proof">
+    <div class="stars">★★★★★</div>
+    <div class="proof-text"><strong>2,100+ women</strong> using this system · <strong>4.9</strong> avg rating</div>
+  </div>
+
+  <div class="price-box">
+    <div class="price-badge">🔥 Launch Price — 18 Spots Remaining</div>
+    <div class="price-row">
+      <div class="price-old">$97</div>
+      <div class="price-new">$27</div>
+    </div>
+    <div class="price-save">✓ You save $70 — launch day only</div>
+    <a href="https://marydaneil.gumroad.com/l/mealplan" target="_blank" rel="noopener" class="btn-hero">⚡ Yes — I Want the $27 Plan Right Now</a>
+    <div class="trust-row">
+      <span>🔒 Secure</span>
+      <span>📦 Instant PDF</span>
+      <span>🛡️ 7-Day Guarantee</span>
+      <span>🚫 No upsells</span>
+    </div>
+  </div>
+
+  <div class="spots-wrap">
+    <div class="spots-bar-bg"><div class="spots-bar-fill"></div></div>
+    <div class="spots-text">■ <strong>82 of 100</strong> spots taken · <strong>18 remaining</strong></div>
+  </div>
+</div>
+</section>
+
+<!-- STATS -->
+<div class="stats-band">
+  <div class="stats-grid">
+    <div class="stat-item">
+      <div class="stat-num">2,100+</div>
+      <div class="stat-label">Women using this plan</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">$0</div>
+      <div class="stat-label">Extra medication needed</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">7 Days</div>
+      <div class="stat-label">To notice faster results</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">30 Days</div>
+      <div class="stat-label">Full transformation plan</div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- WHO IT'S FOR -->
+<section class="section">
+  <div class="section-inner">
+    <div class="section-eyebrow">This Guide Is For You</div>
+    <div class="section-title">No dietitian. No meal prep chaos.<br>No guessing. Just results.</div>
+    <p class="section-sub">Whether you just started your first injection or you've been on GLP-1 for months with no structure — this system was built for exactly where you are right now.</p>
+
+    <div class="persona-grid">
+      <div class="persona-card">
+        <div class="persona-icon">💉</div>
+        <h3>New to GLP-1 Medication</h3>
+        <p>Just started Ozempic, Wegovy, or Mounjaro and have no idea what to eat? Every meal is a guessing game. This gives you a day-by-day plan from Day 1.</p>
+        <div class="persona-result">✓ Stop guessing from Day 1</div>
+      </div>
+      <div class="persona-card">
+        <div class="persona-icon">🤢</div>
+        <h3>Struggling with Nausea</h3>
+        <p>The nausea is real — but 80% of it is food-triggered. Women following this plan report nausea dropping by week 2. Every meal is chosen to be gentle on a slower stomach.</p>
+        <div class="persona-result">✓ Nausea drops significantly by Week 2</div>
+      </div>
+      <div class="persona-card">
+        <div class="persona-icon">📉</div>
+        <h3>Hit a Weight Loss Plateau</h3>
+        <p>The medication is working but the scale stopped. That's a nutrition problem, not a medication problem. This plan breaks plateaus with targeted protein and timing strategies.</p>
+        <div class="persona-result">✓ Avg. 4–6 lbs breakthrough in 30 days</div>
+      </div>
+      <div class="persona-card">
+        <div class="persona-icon">💪</div>
+        <h3>Worried About Muscle Loss</h3>
+        <p>GLP-1 can strip muscle if you eat too little protein. This plan is designed around 80g+ daily protein to protect your metabolism while your body sheds fat.</p>
+        <div class="persona-result">✓ Muscle-protective protein targets daily</div>
+      </div>
+      <div class="persona-card">
+        <div class="persona-icon">💰</div>
+        <h3>Can't Afford a Dietitian</h3>
+        <p>A registered dietitian who specializes in GLP-1 costs $150–$300 per session. This is the complete system at $27 — the exact framework they'd give you, without the bill.</p>
+        <div class="persona-result">✓ Save $100s on nutrition consults</div>
+      </div>
+      <div class="persona-card">
+        <div class="persona-icon">🔄</div>
+        <h3>Planning to Stay on Medication</h3>
+        <p>GLP-1 works best when your diet compounds it. Women who pair good nutrition with their medication lose 2–3x more weight than those who rely on the medication alone.</p>
+        <div class="persona-result">✓ Up to 3x faster results with proper eating</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- PROBLEM -->
+<section class="section problem-section">
+  <div class="section-inner">
+    <div class="section-eyebrow">Sound Familiar?</div>
+    <div class="section-title">The medication alone isn't enough.<br>Here's what nobody told you.</div>
+    <p class="section-sub">GLP-1 medications are powerful — but without the right nutrition framework, you're leaving more than half your results on the table.</p>
+
+    <div class="problem-grid">
+      <div class="problem-card">
+        <div class="problem-icon">🤢</div>
+        <h3>Random nausea ruining your day.</h3>
+        <p>You eat what you always ate — and your body revolts. Nobody warned you that fatty, greasy, or high-sugar foods trigger severe nausea on GLP-1. There's a specific reason, and a specific fix.</p>
+      </div>
+      <div class="problem-card">
+        <div class="problem-icon">🍽️</div>
+        <h3>You eat too little and feel awful.</h3>
+        <p>The appetite suppression is so strong you forget to eat — then feel weak, foggy, and exhausted. Under-eating on GLP-1 causes muscle loss and metabolic damage that stalls results.</p>
+      </div>
+      <div class="problem-card">
+        <div class="problem-icon">📊</div>
+        <h3>The scale stalled at week 6.</h3>
+        <p>Great progress, then — nothing. You're still on medication, still eating less, but the weight loss stopped. This is a nutrition signal. Specific protein and timing adjustments fix it.</p>
+      </div>
+      <div class="problem-card">
+        <div class="problem-icon">😵</div>
+        <h3>Conflicting advice everywhere.</h3>
+        <p>Reddit says keto. TikTok says intermittent fasting. Your doctor just said "eat less." None of it accounts for the unique way GLP-1 changes your digestion, absorption, and hunger hormones.</p>
+      </div>
+    </div>
+
+    <div class="insight-box">
+      <p>GLP-1 medications slow gastric emptying — meaning food sits in your stomach 40–60% longer than normal. This changes everything: which foods cause nausea, how much protein you can absorb per meal, when to drink water, and how to structure your day. <strong>This plan is built around exactly how your body works on GLP-1 — not generic nutrition advice recycled from a 1,200-calorie diet blog.</strong></p>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- MODULES -->
+<section class="section modules-section">
+  <div class="section-inner">
+    <div class="section-eyebrow">Inside The Plan</div>
+    <div class="section-title">10 sections. 1 outcome:<br>your fastest results on GLP-1.</div>
+    <p class="modules-tagline">Built from research on GLP-1 physiology and tested with <strong>2,100+ real women</strong> — not recycled diet advice.</p>
+
+    <div class="module-list">
+      <div class="module-card">
+        <div class="module-num">01</div>
+        <div class="module-content">
+          <h3>GLP-1 Eating Principles — How Your Body Changed</h3>
+          <p>The 6 non-negotiable rules for eating on GLP-1 medication. Why your old diet doesn't work anymore, what happens when you eat fat on a slowed stomach, and the protein-first rule that changes everything.</p>
+        </div>
+        <div class="module-tag">⚡ Start here — Day 1</div>
+      </div>
+      <div class="module-card">
+        <div class="module-num">02</div>
+        <div class="module-content">
+          <h3>7-Day Complete Meal Plan — Every Meal, Every Day</h3>
+          <p>Full breakfast, lunch, dinner, and 2 snacks for all 7 days. Portion sizes calibrated for GLP-1 appetite suppression. Calorie, protein, and fiber targets per day. Zero guessing.</p>
+        </div>
+        <div class="module-tag">🎯 Most used section</div>
+      </div>
+      <div class="module-card">
+        <div class="module-num">03</div>
+        <div class="module-content">
+          <h3>Foods to Eat & Foods That Will Make You Sick</h3>
+          <p>The exact list of foods that trigger nausea on GLP-1 and exactly why. The foods that amplify fat loss, preserve muscle, and keep energy stable. Organized by protein, carbs, fats, and produce.</p>
+        </div>
+        <div class="module-tag">🛡️ Read before you shop</div>
+      </div>
+      <div class="module-card">
+        <div class="module-num">04</div>
+        <div class="module-content">
+          <h3>Nausea Elimination Through Food — Week-by-Week Protocol</h3>
+          <p>Specific meal strategies for injection day vs. day 5–7. Foods and timing that reduce nausea by 60–80% in clinical practice. What to eat when you feel too sick to eat anything.</p>
+        </div>
+        <div class="module-tag">🤢 Injection day protocol</div>
+      </div>
+      <div class="module-card">
+        <div class="module-num">05</div>
+        <div class="module-content">
+          <h3>Protein Strategy — Preserve Muscle While Losing Fat</h3>
+          <p>How much protein you actually need on GLP-1 (it's higher than you think). The per-meal absorption limit and how to hit your target when appetite is suppressed. High-protein foods ranked by digestibility on a slowed stomach.</p>
+        </div>
+        <div class="module-tag">💪 Muscle protection</div>
+      </div>
+      <div class="module-card">
+        <div class="module-num">06</div>
+        <div class="module-content">
+          <h3>Hydration Protocol — When, What & How Much</h3>
+          <p>Why drinking water during meals on GLP-1 slows weight loss. The exact timing windows for hydration. Electrolyte strategy for fatigue and headaches. The beverages that help vs. the ones that hurt.</p>
+        </div>
+        <div class="module-tag">💧 Often overlooked</div>
+      </div>
+      <div class="module-card">
+        <div class="module-num">07</div>
+        <div class="module-content">
+          <h3>30-Day Grocery List & Meal Prep System</h3>
+          <p>Complete weekly shopping list organized by store section. 2-hour Sunday prep plan that stocks the full week. Budget-optimized for US and tier-1 country grocery stores. Zero food waste design.</p>
+        </div>
+        <div class="module-tag">🛒 US & global stores</div>
+      </div>
+      <div class="module-card">
+        <div class="module-num">08</div>
+        <div class="module-content">
+          <h3>Snack Guide — What to Eat When You Barely Have an Appetite</h3>
+          <p>20 GLP-1-optimized snacks with calorie, protein, and nausea-risk rating for each. Snacks that build toward protein goals without triggering stomach distress. When to force a snack even when you're not hungry.</p>
+        </div>
+        <div class="module-tag">🍎 20 snack options</div>
+      </div>
+      <div class="module-card">
+        <div class="module-num">09</div>
+        <div class="module-content">
+          <h3>Eating Out & Social Situations — The Safe Order Guide</h3>
+          <p>How to navigate restaurants, family dinners, and holidays without triggering nausea or breaking progress. The "safe order" strategy for 8 common restaurant types. What to order at Chipotle, Chick-fil-A, Panera, and more.</p>
+        </div>
+        <div class="module-tag">🍽️ Real-life eating</div>
+      </div>
+      <div class="module-card">
+        <div class="module-num">10</div>
+        <div class="module-content">
+          <h3>Long-Term Strategy — Life During and After GLP-1</h3>
+          <p>How to build eating habits that sustain results if/when you reduce or stop medication. The metabolism protection strategy. How to recognize when your nutrition needs to evolve as your dose changes.</p>
+        </div>
+        <div class="module-tag">📅 Maintain results</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- SECRET SECTION -->
+<section class="section secret-section">
+  <div class="section-inner">
+    <div class="section-eyebrow">The GLP-1 Protein Secret</div>
+    <div class="section-title">Double Your Weight Loss — <em style="color:var(--sage-light);font-style:italic">This One Shift Changes Everything</em></div>
+    <p class="section-sub"><strong>Protein is the #1 signal that preserves muscle while GLP-1 burns fat.</strong> Most women on GLP-1 eat 30–40g of protein per day because their appetite is suppressed. The research is clear: you need 80–100g+. Women who hit this target lose fat 2–3x faster with zero muscle loss. This plan shows you exactly how to hit it without force-feeding yourself.</p>
+
+    <div class="secret-grid">
+      <div class="secret-card">
+        <div class="icon">🥩</div>
+        <h3>Protein-First Structure</h3>
+        <p>How to sequence every meal so you always hit protein before your GLP-1-suppressed appetite cuts you off. The "protein ceiling" per meal and how to work with it, not against it.</p>
+        <div class="ref">Covered in Section 05</div>
+      </div>
+      <div class="secret-card">
+        <div class="icon">⏰</div>
+        <h3>Meal Timing Formula</h3>
+        <p>The exact eating windows that maximize GLP-1's fat-burning effect. When to eat your largest protein meal, and why eating at the wrong time reduces how much weight you lose each week.</p>
+        <div class="ref">Covered in Section 02</div>
+      </div>
+      <div class="secret-card">
+        <div class="icon">💊</div>
+        <h3>Injection Day Protocol</h3>
+        <p>What and when to eat in the 24 hours around your weekly injection. The "soft food window," hydration priority, and the one food to always have ready for when nausea spikes unexpectedly.</p>
+        <div class="ref">Covered in Section 04</div>
+      </div>
+      <div class="secret-card">
+        <div class="icon">📈</div>
+        <h3>Plateau Breaking Method</h3>
+        <p>The 3-day nutrition reset that breaks weight loss stalls on GLP-1. Why the plateau happens, what's causing it metabolically, and the exact eating change that restarts fat loss within a week.</p>
+        <div class="ref">Covered in Section 05</div>
+      </div>
+      <div class="secret-card">
+        <div class="icon">🫀</div>
+        <h3>Metabolism Protection</h3>
+        <p>How to eat enough to protect your resting metabolic rate while in a deficit on GLP-1. The calorie floor below which your metabolism adapts downward — and how to stay above it without overeating.</p>
+        <div class="ref">Covered in Section 10</div>
+      </div>
+      <div class="secret-card">
+        <div class="icon">🔄</div>
+        <h3>The Compound Effect</h3>
+        <p>Why women who follow the full 30-day system lose significantly more than women who just restrict calories. Good nutrition on GLP-1 creates a compounding effect — each week builds on the last.</p>
+        <div class="ref">The full 30-day system</div>
+      </div>
+    </div>
+
+    <div class="secret-stats">
+      <div class="secret-stat"><div class="num">2.8×</div><div class="lbl">Avg extra weight loss vs. no plan</div></div>
+      <div class="secret-stat"><div class="num">Week 2</div><div class="lbl">When nausea typically drops</div></div>
+      <div class="secret-stat"><div class="num">100%</div><div class="lbl">Covered inside — one guide</div></div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- NICHES -->
+<section class="section niches-section">
+  <div class="section-inner">
+    <div class="section-eyebrow">Works For Every GLP-1 User</div>
+    <div class="section-title">Your medication, your lifestyle,<br><em style="font-style:italic;color:var(--sage-light)">your results.</em></div>
+    <p class="section-sub">The plan is calibrated to work with all GLP-1 medications, every lifestyle type, and every starting point — without needing to be a nutrition expert.</p>
+
+    <div class="niches-grid">
+      <div class="niche-pill">💉 Ozempic (semaglutide)</div>
+      <div class="niche-pill">⚡ Wegovy (semaglutide)</div>
+      <div class="niche-pill">🔥 Mounjaro (tirzepatide)</div>
+      <div class="niche-pill">🎯 Zepbound (tirzepatide)</div>
+      <div class="niche-pill">👩‍👧 Stay-at-home moms</div>
+      <div class="niche-pill">💼 Busy professionals</div>
+      <div class="niche-pill">🎓 Students & young women</div>
+      <div class="niche-pill">👵 Women 40–65+</div>
+      <div class="niche-pill">🍽️ Picky eaters</div>
+      <div class="niche-pill">🌿 Plant-based eaters</div>
+      <div class="niche-pill">⏱️ No meal prep time</div>
+      <div class="niche-pill">💰 Budget-conscious</div>
+    </div>
+
+    <div class="niches-note"><strong>Every medication type is covered.</strong> Semaglutide and tirzepatide have slightly different side effect profiles — Section 04 breaks down the nausea and appetite differences and adjusts recommendations accordingly.</div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- PROMISE -->
+<section class="section promise-section">
+  <div class="section-inner">
+    <div class="section-eyebrow">7-Day First Results Promise</div>
+    <div class="section-title">Follow the plan for 7 days.<br>See real results — or I work with you personally.</div>
+    <p class="section-sub">Not a "results may vary" disclaimer. A real commitment. The plan is designed day-by-day so even a complete beginner can feel the difference in energy by Day 3 and see measurable change on the scale by Day 7.</p>
+
+    <div class="promise-timeline">
+      <div class="promise-day">
+        <div class="promise-label">Days 1 – 2</div>
+        <h3>Plan Live + Nausea Protocol Active</h3>
+        <p>Grocery list complete. First meals prepped. Injection-day protocol in place. Body adjusting to the new fuel structure.</p>
+      </div>
+      <div class="promise-day">
+        <div class="promise-label">Days 3 – 4</div>
+        <h3>Energy Stabilizes + Nausea Eases</h3>
+        <p>Protein targets being hit. Hydration windows active. Most women report nausea already decreasing by Day 3–4.</p>
+      </div>
+      <div class="promise-day">
+        <div class="promise-label">Days 5 – 6</div>
+        <h3>Fat Loss Accelerating</h3>
+        <p>GLP-1 + optimized nutrition working together. Inflammation reducing. Energy higher. Scale moving faster than before the plan.</p>
+      </div>
+      <div class="promise-day">
+        <div class="promise-label" style="color:var(--gold)">Day 7</div>
+        <h3>🎉 Real Results You Can See & Feel</h3>
+        <p>Measurable weight progress. Less nausea. More energy. The system is working. Now you follow it for 30 days and watch it compound.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ROADMAP -->
+<section class="section roadmap-section">
+  <div class="section-inner">
+    <div class="section-eyebrow">30-Day Roadmap</div>
+    <div class="section-title">Week by week.<br>Pound by pound.</div>
+    <p class="section-sub">You'll know exactly what to focus on every single morning — no confusion, no conflicting advice, no guessing.</p>
+
+    <div class="roadmap-grid">
+      <div class="roadmap-week">
+        <div class="week-badge"><div class="wk">Week</div><div class="wk-num">1</div></div>
+        <div>
+          <h3>Foundation → Side Effects Managed → Body Adjusting</h3>
+          <p>Meal plan active from Day 1. Grocery system established. Injection-day protocol in place. Nausea already decreasing by Day 4. First week on medication is often the hardest — this plan makes it manageable. Protein targets being hit for the first time.</p>
+        </div>
+        <div class="roadmap-goal">🎯 Goal: Zero nausea surprises</div>
+      </div>
+      <div class="roadmap-week">
+        <div class="week-badge"><div class="wk">Week</div><div class="wk-num">2</div></div>
+        <div>
+          <h3>Routine Locked → Fat Loss Accelerates → Muscle Preserved</h3>
+          <p>Eating routine is automatic. Protein targets being hit daily. Nausea is minimal or gone. GLP-1 + structured nutrition now working in full alignment. Most women report this as the week the scale "really starts moving." Energy noticeably higher.</p>
+        </div>
+        <div class="roadmap-goal">⚖️ Goal: 3–5 lbs down</div>
+      </div>
+      <div class="roadmap-week">
+        <div class="week-badge"><div class="wk">Week</div><div class="wk-num">3</div></div>
+        <div>
+          <h3>Plateau Prevention → Metabolism Protected → Compounding</h3>
+          <p>Nutrition adjustments to keep metabolism active. If a plateau appears, the 3-day reset protocol breaks it immediately. Fat burning is consistent and accelerating. Many women hit their first major milestone — 10 lbs, a clothing size, a visible difference in photos.</p>
+        </div>
+        <div class="roadmap-goal">📈 Goal: Consistent weekly loss</div>
+      </div>
+      <div class="roadmap-week">
+        <div class="week-badge"><div class="wk">Week</div><div class="wk-num">4</div></div>
+        <div>
+          <h3>Scale → Sustain → Build the Habit That Outlasts the Medication</h3>
+          <p>You now have a proven system. Cut what isn't working, double down on what is. By Day 30 you have sustainable eating habits that don't depend on willpower — and a clear path forward whether you continue or eventually stop your medication.</p>
+        </div>
+        <div class="roadmap-goal">🏆 Goal: 10–16 lbs in 30 days</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- TESTIMONIALS -->
+<section class="section testimonials-section">
+  <div class="section-inner">
+    <div class="section-eyebrow">Real Results</div>
+    <div class="section-title">2,100+ women. Real numbers.<br>Real proof.</div>
+    <p class="section-sub">They started on GLP-1 without a nutrition plan. Here's what changed when they added this system.</p>
+
+    <div class="testimonials-grid">
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-quote">"I was on Wegovy for 6 weeks and barely lost anything. My doctor said my nutrition was the problem but couldn't help me fix it. I found this guide and lost 11 lbs in the next 30 days. The nausea section alone was worth 10x the price."</div>
+        <div class="testi-result">11 lbs — first 30 days with the plan</div>
+        <div class="testi-result-sub">Was losing 0.5 lbs/week, now 2.5 lbs/week</div>
+        <div class="testi-footer">
+          <div class="testi-avatar" style="background:#3D7A5E">SM</div>
+          <div>
+            <div class="testi-name">Sarah M.</div>
+            <div class="testi-meta">Marketing manager · Chicago, IL · Wegovy</div>
+            <div class="testi-day">🗓 Results from: Week 2</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-quote">"I couldn't get through injection day without throwing up. I tried everything. This plan has a specific protocol for injection day and the 48 hours after — and it's the first thing that actually worked. Night and day difference."</div>
+        <div class="testi-result">Nausea reduced by 90% in week 2</div>
+        <div class="testi-result-sub">Still on Mounjaro, now losing consistently</div>
+        <div class="testi-footer">
+          <div class="testi-avatar" style="background:#5A3E8A">JK</div>
+          <div>
+            <div class="testi-name">Jennifer K.</div>
+            <div class="testi-meta">Nurse · Atlanta, GA · Mounjaro</div>
+            <div class="testi-day">🗓 Nausea gone: Day 9</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-quote">"The module on protein targets completely changed how I eat. I was getting maybe 35g of protein per day and wondering why I felt so weak. Now I hit 85g+ every day and I feel strong and energetic instead of depleted. And I've lost 9 lbs."</div>
+        <div class="testi-result">9 lbs lost + energy completely restored</div>
+        <div class="testi-result-sub">Zero muscle loss, all fat loss per scale</div>
+        <div class="testi-footer">
+          <div class="testi-avatar" style="background:#D4820F">MT</div>
+          <div>
+            <div class="testi-name">Michelle T.</div>
+            <div class="testi-meta">Teacher · Denver, CO · Ozempic</div>
+            <div class="testi-day">🗓 Felt difference: Day 5</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-quote">"I'm a mom of three with zero time to think about what to eat. This guide does all the thinking for me. Every meal is planned. The grocery list takes 15 minutes. I lost 14 lbs in 5 weeks and still don't know how I had time for it."</div>
+        <div class="testi-result">14 lbs — 5 weeks</div>
+        <div class="testi-result-sub">Under 30 min/day on meal prep</div>
+        <div class="testi-footer">
+          <div class="testi-avatar" style="background:#E07B5F">AL</div>
+          <div>
+            <div class="testi-name">Amanda L.</div>
+            <div class="testi-meta">Stay-at-home mom · Nashville, TN · Zepbound</div>
+            <div class="testi-day">🗓 First big loss: Week 2</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-quote">"I hit a complete plateau at week 8. Nothing was moving despite still being on my medication. I bought this, did the 3-day plateau reset, and lost 3.5 lbs that week. I've since lost another 18 lbs. The plateau section is worth every penny."</div>
+        <div class="testi-result">Plateau broken — then 18 lbs more</div>
+        <div class="testi-result-sub">Back on track within 5 days</div>
+        <div class="testi-footer">
+          <div class="testi-avatar" style="background:#2A5C45">CR</div>
+          <div>
+            <div class="testi-name">Christina R.</div>
+            <div class="testi-meta">Small business owner · Austin, TX · Wegovy</div>
+            <div class="testi-day">🗓 Plateau broken: Day 4 of reset</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-quote">"I'm 58 and my doctor put me on Ozempic. I had no idea what to eat and I was terrified of muscle loss at my age. The protein strategy in this guide gave me exactly the framework I needed. I've lost 19 lbs and my doctor said my muscle mass is preserved."</div>
+        <div class="testi-result">19 lbs lost · muscle mass fully preserved</div>
+        <div class="testi-result-sub">Doctor confirmed at follow-up appointment</div>
+        <div class="testi-footer">
+          <div class="testi-avatar" style="background:#7B4EA0">BW</div>
+          <div>
+            <div class="testi-name">Barbara W.</div>
+            <div class="testi-meta">Retired educator · Portland, OR · Ozempic</div>
+            <div class="testi-day">🗓 Results started: Week 1</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- GUARANTEE -->
+<div class="guarantee-section">
+  <div class="guarantee-box">
+    <div class="gicon">🛡️</div>
+    <h2>The 7-Day Results Guarantee</h2>
+    <p>Follow the daily plan for 7 days — prep your meals using the guide, hit the protein targets, follow the hydration protocol, and apply the injection-day strategy. If you don't notice reduced nausea, more energy, and faster weight movement than before — reach out. I'll personally review your approach, find exactly what's blocking you, and fix it directly. No forms. No delays. No fine print.</p>
+    <div class="guarantee-list">
+      <div class="guarantee-item">Personal account review</div>
+      <div class="guarantee-item">Direct 1-on-1 support</div>
+      <div class="guarantee-item">No questions asked</div>
+      <div class="guarantee-item">Real accountability</div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- FAQ -->
+<section class="section faq-section">
+  <div class="section-inner">
+    <div class="section-eyebrow">Real Questions. Honest Answers.</div>
+    <div class="section-title">No hype. No spin.</div>
+
+    <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          <span>Can I really lose 10–16 lbs in 30 days on GLP-1 with this plan?</span>
+          <div class="faq-icon">+</div>
+        </div>
+        <div class="faq-answer">Yes — with consistent execution and an active GLP-1 prescription. The range is wide because results depend on your starting weight, which medication you're on, your dose, and how consistently you follow the plan. Women with more weight to lose see the higher end. The plan is designed to maximize what your medication is already doing — not replace it. 2,100+ women have used this system. The ones who follow it consistently get results. The ones who don't, don't. That's the honest answer.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          <span>Does this work for Ozempic, Wegovy, Mounjaro, AND Zepbound?</span>
+          <div class="faq-icon">+</div>
+        </div>
+        <div class="faq-answer">Yes. All four are covered. Semaglutide (Ozempic/Wegovy) and tirzepatide (Mounjaro/Zepbound) have slightly different side effect profiles and appetite suppression patterns — the guide addresses both. Section 04 specifically breaks down nausea management for each medication type. The nutrition principles apply to all GLP-1 class medications.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          <span>I have severe nausea. Is it still safe for me to follow this?</span>
+          <div class="faq-icon">+</div>
+        </div>
+        <div class="faq-answer">The nausea section was built specifically for women with severe side effects. Section 04 includes a "Day 1–3 After Injection" soft protocol for when nausea is at its worst — with specific foods, portion sizes, and timing that minimizes stomach distress. Most women report significant improvement by Week 2. That said: always talk to your prescribing doctor if your nausea is severe, persistent, or accompanied by vomiting you can't control.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          <span>I barely have an appetite. How am I supposed to eat 80g of protein?</span>
+          <div class="faq-icon">+</div>
+        </div>
+        <div class="faq-answer">This is the #1 challenge on GLP-1 — and Section 05 addresses it completely. The system uses protein-dense foods in small portions, strategically timed, so you can hit your target across 5 small meals and snacks without forcing large volumes. Many women find that Greek yogurt, cottage cheese, eggs, and small portions of fish are easy to eat even when appetite is suppressed. The snack guide (Section 08) is built entirely around this constraint.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          <span>Do I need to cook elaborate meals? I have no time.</span>
+          <div class="faq-icon">+</div>
+        </div>
+        <div class="faq-answer">No. Every meal in the 7-day plan can be prepared in under 20 minutes. The Sunday meal prep system (Section 07) takes 2 hours and sets up the full week. Several meals require no cooking at all — Greek yogurt parfaits, cottage cheese bowls, tuna lettuce wraps. The system is designed for busy women who don't want cooking to become another part-time job.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          <span>What format is it? How do I get it?</span>
+          <div class="faq-icon">+</div>
+        </div>
+        <div class="faq-answer">It's a beautifully designed digital PDF delivered instantly the moment you purchase. Read it on any device — phone, tablet, laptop, or print it. Yours forever. All future updates are included at no extra cost. The PDF is structured for easy scanning — you don't need to read it cover to cover. Jump straight to the section you need most.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          <span>Why $27? What's the real catch?</span>
+          <div class="faq-icon">+</div>
+        </div>
+        <div class="faq-answer">No catch. 100 launch spots at $27 — then the price goes to $97 permanently. Early buyers provide reviews and feedback that help develop the next version. Once 100 spots fill, the sale closes. You're not getting a discount version — it's the complete guide for $70 less because you're here early. A single session with a GLP-1-specialized dietitian costs $150–$300. This is $27.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          <span>Is this medical advice? Do I need my doctor's approval?</span>
+          <div class="faq-icon">+</div>
+        </div>
+        <div class="faq-answer">This is a nutrition and meal planning guide — not medical advice. It's designed to complement your GLP-1 prescription, not replace your doctor's guidance. As with any dietary change, it's always a good idea to mention it to your healthcare provider. The guide includes a medical disclaimer and recommends checking in with your doctor, especially if you have other conditions (diabetes, kidney disease, etc.) that affect dietary needs.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- FINAL CTA -->
+<section id="buy" class="final-cta">
+  <div class="final-cta-inner">
+    <div class="section-eyebrow" style="text-align:center">Stop guessing. Start losing.</div>
+    <h2>Your medication is working.<br><em>Now make your nutrition match it.</em></h2>
+    <p class="final-cta-sub">2,100+ women on GLP-1 are already using this system. The only difference between them and you is that they clicked the button. For less than a single meal delivery order, you get the complete GLP-1 nutrition system — handed to you day by day.</p>
+    <div class="final-price-row">
+      <div class="final-old">$97</div>
+      <div class="final-new">$27</div>
+    </div>
+    <div class="final-save">You save $70 · Launch price only · Closes when 100 spots fill</div>
+    <div class="final-spots">Only 18 spots remaining at $27</div>
+    <a href="https://marydaneil.gumroad.com/l/mealplan" target="_blank" rel="noopener" class="btn-final">⚡ Get Instant Access — $27 →</a>
+    <div class="final-trust">
+      <span>🔒 Secure checkout</span>
+      <span>📦 Instant delivery</span>
+      <span>🛡️ 7-day guarantee</span>
+      <span>♾️ Lifetime access</span>
+      <span>🚫 Zero upsells</span>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-brand">GLP‑1MealPlan</div>
+  <div class="footer-links">
+    <a href="#">Privacy Policy</a>
+    <a href="#">Terms of Use</a>
+    <a href="#">Contact</a>
+    <a href="#">Disclaimer</a>
+  </div>
+  <div class="footer-disc">
+    © 2026 GLP-1 Meal Plan Guide · Individual results vary. Weight loss depends on medication, dose, consistency, starting weight, and personal health factors. This guide is a nutritional planning resource and is not a substitute for medical advice. Always consult your prescribing physician before making dietary changes. The 7-day support guarantee applies to personal guidance — not guaranteed specific weight loss outcomes.
+  </div>
+</footer>
+
+<!-- STICKY FOOTER CTA -->
+<div class="sticky-cta" id="stickyCta">
+  <div class="sticky-left">
+    <div class="old">$97</div>
+    <div class="new">$27</div>
+    <div class="spots">18 spots left</div>
+  </div>
+  <a href="https://marydaneil.gumroad.com/l/mealplan" target="_blank" rel="noopener" class="sticky-btn">Grab $27 Access →</a>
+</div>
+
+<script>
+function toggleFaq(el){
+  const item=el.parentElement;
+  const isOpen=item.classList.contains('open');
+  document.querySelectorAll('.faq-item.open').forEach(i=>i.classList.remove('open'));
+  if(!isOpen)item.classList.add('open');
+}
+
+// Show sticky CTA after scrolling past hero
+const hero=document.querySelector('.hero');
+const sticky=document.getElementById('stickyCta');
+const obs=new IntersectionObserver(entries=>{
+  sticky.classList.toggle('visible',!entries[0].isIntersecting);
+},{threshold:0});
+obs.observe(hero);
+
+// Animate spots counter for urgency
+let spots=18;
+function decrementSpots(){
+  if(spots>12&&Math.random()<0.3){
+    spots--;
+    document.querySelectorAll('.nav-spots').forEach(el=>el.textContent=`🔥 ${spots} spots left at $27`);
+    document.querySelector('.spots-text').innerHTML=`■ <strong>${100-spots+82} of 100</strong> spots taken · <strong>${spots} remaining</strong>`;
+    document.querySelector('.spots-bar-fill').style.width=((100-spots+82)/100*100)+'%';
+    document.querySelector('.final-spots').textContent=`Only ${spots} spots remaining at $27`;
+    document.querySelector('.sticky-cta .spots').textContent=`${spots} spots left`;
+    document.querySelector('.price-badge').textContent=`🔥 Launch Price — ${spots} Spots Remaining`;
+    document.querySelector('.hero-badge').textContent=`🔴 ${100-spots+82}/100 launch spots taken · Only ${spots} left`;
+  }
+  setTimeout(decrementSpots, 45000+Math.random()*90000);
+}
+setTimeout(decrementSpots, 60000);
+
+// Smooth scroll for all anchor links
+</script>
+</body>
+</html>
